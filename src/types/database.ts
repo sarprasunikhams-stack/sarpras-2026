@@ -1,1 +1,0 @@
-// Generate from Supabase after finalizing schema: npx supabase gen types typescript --project-id PROJECT_ID > src/types/database.ts\nexport type Json=string|number|boolean|null|{[key:string]:Json|undefined}|Json[];
